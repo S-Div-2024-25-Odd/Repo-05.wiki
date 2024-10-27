@@ -1,4 +1,4 @@
-## Team 5:
+## Team 5
 |Roll NO.|Name|Srn|
 |---|---|---|
 |1918|T Sanjana|01FE24BAR019|
