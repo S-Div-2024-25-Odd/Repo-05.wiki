@@ -23,6 +23,8 @@ mass=density * volume=1.185 * 12=0.0142kg
 
 total mass=mass of the sheet + mass of motor+ mass of others 
 
+total mass= 0.0142kg + 0.12kg * 3 + 0.55kg
+
 total mass= 0.91kg
 
 f=mg= 0.91*9.8=8.928N
@@ -47,4 +49,4 @@ current through 3.5 RMP DC motor is 70mA
 
 current through 300 RMP DC motor is 300mA
 
-For all three motors by combining current we get almost  400mA of current so we need 12v Adapter .
+For all three motors by combining current we get almost  400mA of current, so we need 12v Adapter .
